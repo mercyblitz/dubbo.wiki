@@ -8,6 +8,6 @@
 
 为了更好地实践微服务架构，Dubbo 从 `2.5.7` 版本开始， 针对 Spring 应用场景（包括 Spring Boot 和 Spring Cloud），新引入注解驱动（Annotation-Driven）、外部化配置（External Configuration）等编程模型。同时，新的编程模型也是即将发布的 Spring Boot Starter（[`dubbo-spring-boot-starter`](https://github.com/dubbo/dubbo-spring-boot-project)） 的基础设施。更为重要的是，从 Dubbo `2.5.8` 开始，无论传统 Spring 应用，还是 Spring Boot 应用，两者之间可以实现无缝迁移（无需任何调整）。
 
-## 注解驱动（Annotation-Driven）
+## [注解驱动(Annotation-Driven)](https://github.com/mercyblitz/dubbo/wiki/Dubbo-%E6%B3%A8%E8%A7%A3%E9%A9%B1%E5%8A%A8%EF%BC%88Annotation-Driven%EF%BC%89)
 
 ## 外部化配置（External Configuration）
